@@ -1,0 +1,1 @@
+{"name":"\u0420\u0443\u0431\u0440\u0438\u043a\u0438","slug":"category","description":"","types":["post"],"hierarchical":true,"rest_base":"categories","rest_namespace":"wp\/v2","_links":{"collection":[{"href":"taxonomies"}],"wp:items":[{"href":"categories"}],"curies":[{"name":"wp","href":"https:\/\/api.w.org\/{rel}","templated":true}]}}
