@@ -1,0 +1,13 @@
+{
+  "appId": "com.example.myapp",
+  "appName": "Zbroia Modeli",
+  "webDir": "public/website",
+  "bundledWebRuntime": false,
+  "server": {
+    "startPath": "/modeli/index.html",
+    "cleartext": true
+  },
+  "android": {
+    "backgroundColor": "#ffffff"
+  }
+}
